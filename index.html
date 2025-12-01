@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio Website</title>
+
+  <!-- Modern Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <div class="logo">Osuya Elisha Chukwunomsue</div>
+
+    <ul id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header id="home" class="hero container">
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Your Name</span></h1>
+      <p>
+        I’m a Software Engineer who builds clean, fast, and scalable digital experiences.
+        Passionate about modern web technologies and creating real-world solutions.
+      </p>
+
+      <a href="Elisha-Osuya-CV.pdf" download class="btn-primary">Download CV</a>
+    </div>
+
+    <!-- ADD YOUR IMAGE HERE -->
+    <img src="/images/me.jpg" class="hero-img" alt="My Photo">
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="container section">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      Write a clean, professional description about who you are, your experience,
+      your passion, and what makes you a great developer.
+    </p>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="container section">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-grid">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>Node.js</span>
+      <span>Python</span>
+      <span>Django</span>
+      <span>Git & GitHub</span>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+<section id="projects" class="container section">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <h3>My Portfolio Website</h3>
+      <p>A fully responsive personal portfolio built with HTML and CSS. It showcases my skills, projects, and contact details with a clean, modern layout.</p>
+      <a href="#" class="school-website1.vercel.app">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Luxury Showroom</h3>
+      <p>A sleek and interactive luxury product showroom developed using React. It features dynamic components, smooth UI interactions, and a modern product display layout.</p>
+      <a href="#" class="luxury-showroom.vercel.app">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Elvis Ceramics Website</h3>
+      <p>A React-based business website for a ceramics brand, designed with reusable components, responsive pages, and a clean interface to showcase products and services.</p>
+      <a href="#" class="elvisceramicsenterprices.vercel.app">View Project →</a>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="container section">
+    <h2 class="section-title">Contact</h2>
+
+    <p>Email: <a href="mailto:elishaosuya@gmail.com">elishaosuya@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/elisha-osuya-715500247/" target="_blank">My LinkedIn</a></p>
+    <p>GitHub: <a href="https://github.com/Elisha-hub-stack" target="_blank">My GitHub</a></p>
+
+  </section>
+
+  <footer>
+    © 2025 Osuya Elisha Chukwunomsue — All Rights Reserved.
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("nav-links").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>
